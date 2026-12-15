@@ -1,0 +1,34 @@
+
+# Dataset loading
+beir
+
+# Dense retrieval and embeddings
+sentence-transformers
+torch
+
+# Sparse retrieval
+bm25s
+
+# Vector operations and data processing
+numpy
+pandas
+scipy
+
+# Knowledge graph
+networkx
+
+# Evaluation and metrics
+scikit-learn
+
+# Configuration and utilities
+pyyaml
+tqdm
+
+# Visualization
+matplotlib
+
+# Testing
+pytest
+
+
+requests
